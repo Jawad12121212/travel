@@ -1,0 +1,12 @@
+{
+  "/(admin)/all-users/page": "/all-users",
+  "/(admin)/dashboard/page": "/dashboard",
+  "/(admin)/trips/page": "/trips",
+  "/(root)/page": "/",
+  "/(root)/posts/[id]/page": "/posts/[id]",
+  "/_not-found/page": "/_not-found",
+  "/api/users/route": "/api/users",
+  "/payment/[id]/page": "/payment/[id]",
+  "/sign-in/page": "/sign-in",
+  "/success/page": "/success"
+}
